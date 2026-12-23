@@ -139,7 +139,7 @@ export const jsConfigs = [
             // "no-ternary": "error",
             // "no-this-before-super": "error", // Disabled by tseslint's eslint-recommended-raw
             // "no-throw-literal": "error", // Disabled by tseslint's recommended-type-checked
-            // "no-unassigned-vars": "error",
+            // "no-unassigned-vars": "error", // Enabled in recommended
             // "no-undef": "error", // Disabled by tseslint's eslint-recommended-raw
             "no-undef-init": "error",
             // "no-undefined": "error",
@@ -157,7 +157,7 @@ export const jsConfigs = [
             // "no-unused-private-class-members": "error", // Enabled in recommended
             // "no-unused-vars": "error", // Disabled by tseslint's recommended-type-checked
             // "no-use-before-define": "error",
-            // "no-useless-assignment": "error",
+            // "no-useless-assignment": "error", // Enabled in recommended
             // "no-useless-backreference": "error", // Enabled in recommended
             "no-useless-call": "error",
             // "no-useless-catch": "error", // Enabled in recommended
@@ -187,6 +187,7 @@ export const jsConfigs = [
             // "prefer-rest-params": "error", // Enabled by tseslint's eslint-recommended-raw
             // "prefer-spread": "error", // Enabled by tseslint's eslint-recommended-raw
             "prefer-template": "error",
+            // "preserve-caught-error": "error", // Enabled in recommended
             "radix": ["error", "as-needed"],
             "require-atomic-updates": "error",
             // "require-await": "error", // Disabled by tseslint's recommended-type-checked
