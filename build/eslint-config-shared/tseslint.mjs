@@ -75,12 +75,13 @@ export const tseslintConfigs = [
             // "@typescript-eslint/no-extraneous-class": "error", // Enabled in strict
             // "@typescript-eslint/no-floating-promises": "error", // Enabled in recommended
             // "@typescript-eslint/no-for-in-array": "error", // Enabled in recommended
+            // "@typescript-eslint/no-generated-empty-object-type": "error", // Enabled in strict
             // "@typescript-eslint/no-implied-eval": "error", // Enabled in recommended
             // "@typescript-eslint/no-import-type-side-effects": "error",
             // "@typescript-eslint/no-inferrable-types": "error", // Enabled in stylistic
             // "@typescript-eslint/no-invalid-this": "error",
             // "@typescript-eslint/no-invalid-void-type": "error", // Enabled in strict
-            // "@typescript-eslint/no-loop-func": "error",
+            // "@typescript-eslint/no-loop-func": "error", // Deprecated
             // "@typescript-eslint/no-magic-numbers": "error",
             // "@typescript-eslint/no-meaningless-void-operator": "error", // Enabled in strict
             // "@typescript-eslint/no-misused-new": "error", // Enabled in recommended
@@ -94,7 +95,7 @@ export const tseslintConfigs = [
             // "@typescript-eslint/no-redeclare": "error",
             // "@typescript-eslint/no-redundant-type-constituents": "error", // Enabled in recommended
             // "@typescript-eslint/no-require-imports": "error", // Enabled in recommended
-            // "@typescript-eslint/no-restricted-imports": "error",
+            // "@typescript-eslint/no-restricted-imports": "error", // Deprecated
             // "@typescript-eslint/no-restricted-types": "error",
             // "@typescript-eslint/no-shadow": "error",
             // "@typescript-eslint/no-this-alias": "error", // Enabled in recommended
@@ -106,12 +107,13 @@ export const tseslintConfigs = [
             // "@typescript-eslint/no-unnecessary-type-arguments": "error", // Enabled in strict
             // "@typescript-eslint/no-unnecessary-type-assertion": "error", // Enabled in recommended
             // "@typescript-eslint/no-unnecessary-type-constraint": "error", // Enabled in recommended
-            // "@typescript-eslint/no-unnecessary-type-conversion": "error",
+            // "@typescript-eslint/no-unnecessary-type-conversion": "error", // Enabled in strict
             // "@typescript-eslint/no-unnecessary-type-parameters": "error", // Enabled in strict
             // "@typescript-eslint/no-unsafe-argument": "error", // Enabled in recommended
             // "@typescript-eslint/no-unsafe-assignment": "error", // Enabled in recommended
             // "@typescript-eslint/no-unsafe-call": "error", // Enabled in recommended
             // "@typescript-eslint/no-unsafe-declaration-merging": "error", // Enabled in recommended
+            // "@typescript-eslint/no-unsafe-enum-assignment": "error", // Enabled in strict
             // "@typescript-eslint/no-unsafe-enum-comparison": "error", // Enabled in recommended
             // "@typescript-eslint/no-unsafe-function-type": "error", // Enabled in recommended
             // "@typescript-eslint/no-unsafe-member-access": "error", // Enabled in recommended
@@ -119,9 +121,11 @@ export const tseslintConfigs = [
             // "@typescript-eslint/no-unsafe-type-assertion": "error",
             // "@typescript-eslint/no-unsafe-unary-minus": "error", // Enabled in recommended
             // "@typescript-eslint/no-unused-expressions": "error", // Enabled in recommended
+            "@typescript-eslint/no-unused-private-class-members": "error",
             // "@typescript-eslint/no-unused-vars": "error", // Enabled in recommended
             // "@typescript-eslint/no-use-before-define": "error",
             // "@typescript-eslint/no-useless-constructor": "error", // Enabled in strict
+            // "@typescript-eslint/no-useless-default-assignment": "error", // Enabled in strict
             // "@typescript-eslint/no-useless-empty-export": "error",
             // "@typescript-eslint/no-wrapper-object-types": "error", // Enabled in recommended
             // "@typescript-eslint/non-nullable-type-assertion-style": "error", // Enabled in stylistic
@@ -158,6 +162,7 @@ export const tseslintConfigs = [
             }], // Enabled in recommended
             // "@typescript-eslint/return-await": "error", // Enabled in strict
             // "@typescript-eslint/strict-boolean-expressions": "error",
+            "@typescript-eslint/strict-void-return": "error",
             // "@typescript-eslint/switch-exhaustiveness-check": "error",
             // "@typescript-eslint/triple-slash-reference": "error", // Enabled in recommended
             // "@typescript-eslint/unbound-method": "error", // Enabled in recommended
