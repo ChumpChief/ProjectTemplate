@@ -10,9 +10,9 @@ export const jsConfigs = [
             "block-scoped-var": "error",
             "camelcase": "error",
             // "capitalized-comments": "error",
-            // "class-methods-use-this": "error", // Disabled by tseslint's class-methods-use-this
+            // "class-methods-use-this": "error",
             "complexity": "error",
-            "consistent-return": "error",
+            "consistent-return": "error", // Disabled for @typescript-eslint/consistent-return
             "consistent-this": "error",
             // "constructor-super": "error", // Disabled by tseslint's eslint-recommended-raw
             "curly": "error",
@@ -31,7 +31,7 @@ export const jsConfigs = [
             "id-denylist": "error",
             // "id-length": "error",
             // "id-match": "error",
-            // "init-declarations": "error", // Disabled for @typescript-eslint/init-declarations
+            // "init-declarations": "error",
             "logical-assignment-operators": "error",
             // "max-classes-per-file": "error",
             // "max-depth": "error",
@@ -176,7 +176,7 @@ export const jsConfigs = [
             // "operator-assignment": "error",
             // "prefer-arrow-callback": "error",
             // "prefer-const": "error", // Enabled by tseslint's eslint-recommended-raw
-            "prefer-destructuring": "error",
+            "prefer-destructuring": "error", // Disabled for @typescript-eslint/prefer-destructuring
             // "prefer-exponentiation-operator": "error",
             // "prefer-named-capture-group": "error",
             // "prefer-numeric-literals": "error",

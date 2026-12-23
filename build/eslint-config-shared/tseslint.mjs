@@ -43,7 +43,8 @@ export const tseslintConfigs = [
             // "@typescript-eslint/class-methods-use-this": "error",
             // "@typescript-eslint/consistent-generic-constructors": "error", // Enabled in stylistic
             // "@typescript-eslint/consistent-indexed-object-style": "error", // Enabled in stylistic
-            // "@typescript-eslint/consistent-return": "error",
+            "consistent-return": "off", // Disabled for @typescript-eslint/consistent-return
+            "@typescript-eslint/consistent-return": "error",
             // "@typescript-eslint/consistent-type-assertions": "error", // Enabled in stylistic
             "@typescript-eslint/consistent-type-definitions": ["error", "type"], // Enabled in stylistic
             // "@typescript-eslint/consistent-type-exports": "error",
@@ -133,7 +134,8 @@ export const tseslintConfigs = [
             // "@typescript-eslint/only-throw-error": "error", // Enabled in recommended
             // "@typescript-eslint/parameter-properties": "error",
             // "@typescript-eslint/prefer-as-const": "error", // Enabled in recommended
-            // "@typescript-eslint/prefer-destructuring": "error",
+            "prefer-destructuring": "off", // Disabled for @typescript-eslint/prefer-destructuring
+            "@typescript-eslint/prefer-destructuring": "error",
             // "@typescript-eslint/prefer-enum-initializers": "error",
             // "@typescript-eslint/prefer-find": "error", // Enabled in stylistic
             // "@typescript-eslint/prefer-for-of": "error", // Enabled in stylistic
