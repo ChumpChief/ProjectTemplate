@@ -154,7 +154,7 @@ export const jsConfigs = [
             // "no-unsafe-optional-chaining": "error", // Enabled in recommended
             // "no-unused-expressions": "error", // Disabled by tseslint's recommended-type-checked
             // "no-unused-labels": "error", // Enabled in recommended
-            "no-unused-private-class-members": "off", // Disabled for @typescript-eslint/no-unused-private-class-members
+            // "no-unused-private-class-members": "error", // Enabled in recommended
             // "no-unused-vars": "error", // Disabled by tseslint's recommended-type-checked
             // "no-use-before-define": "error",
             // "no-useless-assignment": "error", // Enabled in recommended
