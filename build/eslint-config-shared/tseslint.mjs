@@ -40,9 +40,8 @@ export const tseslintConfigs = [
             // getter-return, no-class-assign, no-const-assign, no-dupe-args,
             // no-dupe-keys, no-func-assign, no-import-assign,
             // no-new-native-nonconstructor, no-new-symbol, no-obj-calls,
-            // no-return-await, no-setter-return, no-this-before-super,
-            // no-throw-literal, no-undef, no-unreachable, no-unsafe-negation,
-            // no-with.
+            // no-setter-return, no-this-before-super, no-undef,
+            // no-unreachable, no-unsafe-negation, no-with.
             // "@typescript-eslint/adjacent-overload-signatures": "error", // Enabled in stylistic
             // "@typescript-eslint/array-type": "error", // Enabled in stylistic
             // "@typescript-eslint/await-thenable": "error", // Enabled in recommended
@@ -157,6 +156,7 @@ export const tseslintConfigs = [
             // "@typescript-eslint/no-useless-empty-export": "error",
             // "@typescript-eslint/no-wrapper-object-types": "error", // Enabled in recommended
             // "@typescript-eslint/non-nullable-type-assertion-style": "error", // Enabled in stylistic
+            // "no-throw-literal": "off", // Disable for @typescript-eslint/only-throw-error
             // "@typescript-eslint/only-throw-error": "error", // Enabled in recommended
             // "@typescript-eslint/parameter-properties": "error",
             // "@typescript-eslint/prefer-as-const": "error", // Enabled in recommended
@@ -191,6 +191,7 @@ export const tseslintConfigs = [
                 allowNumber: true,
                 allowRegExp: true,
             }], // Enabled in recommended
+            // "no-return-await": "off", // Disable for @typescript-eslint/return-await
             // "@typescript-eslint/return-await": "error", // Enabled in strict
             // "@typescript-eslint/strict-boolean-expressions": "error",
             "@typescript-eslint/strict-void-return": "error",
