@@ -32,6 +32,10 @@ jobs:
         uses: pnpm/setup@v3.1.2
         with:
           install: false
+          cache: true
+          # Only main writes the store cache; other branches restore from it
+          # without adding write surface or racing on the cache.
+          save-cache: ${{ github.ref == 'refs/heads/main' }}
 
       - name: Install dependencies
         run: |
