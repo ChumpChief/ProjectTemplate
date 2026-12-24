@@ -12,6 +12,13 @@ on:
 
   workflow_dispatch:
 
+concurrency:
+  # For PRs, group by ref so newer pushes cancel in-flight runs.  For other
+  # events (e.g. pushes to main), append the run id so every run gets its own
+  # group and runs complete concurrently, preserving the full run history.
+  group: ${{ github.workflow }}-${{ github.ref }}${{ github.event_name != 'pull_request' && format('-{0}', github.run_id) || '' }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
 jobs:
   ci-validation:
     name: CI Validation
