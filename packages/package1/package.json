@@ -26,7 +26,7 @@
         "eslint-config-shared": "workspace:*",
         "jest": "^30.5.2",
         "tsconfig-shared": "workspace:*",
-        "typescript": "^6.0.3"
+        "typescript": "^7.1.2"
     },
     "repository": {
         "type": "git",

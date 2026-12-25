@@ -26,14 +26,7 @@ export default {
         rules: [
             {
                 test: /\.tsx?$/,
-                use: [
-                    {
-                        loader: "ts-loader",
-                        options: {
-                            projectReferences: true,
-                        },
-                    },
-                ],
+                use: ["ts-loader"],
             },
         ],
     },
