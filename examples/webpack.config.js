@@ -26,7 +26,18 @@ export default {
         rules: [
             {
                 test: /\.tsx?$/,
-                use: ["ts-loader"],
+                use: [
+                    {
+                        loader: "ts-loader",
+                        options: {
+                            // Declarations belong to the tsc build (built/), not the bundle (webpacked/)
+                            compilerOptions: {
+                                declaration: false,
+                                declarationMap: false,
+                            },
+                        },
+                    },
+                ],
             },
         ],
     },
