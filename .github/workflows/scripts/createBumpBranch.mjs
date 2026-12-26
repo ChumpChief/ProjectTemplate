@@ -1,4 +1,4 @@
-module.exports = async ({github, context, core, exec}, dryRun) => {
+export default async ({github, context, core, exec}, dryRun) => {
     if (!context.ref.includes("refs/heads/")) {
         throw new Error("Expected a branch!");
     }

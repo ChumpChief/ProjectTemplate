@@ -1,6 +1,6 @@
 const maxWaitTimeMs = 10 * 60 * 1000; // 10 minutes
 const checkFrequencySeconds = 5;
-module.exports = async ({github, context, core, exec}, { prNumber }) => {
+export default async ({github, context, core, exec}, { prNumber }) => {
     const timeoutTime = Date.now() + maxWaitTimeMs;
     console.log(`${new Date().toLocaleString()}: Waiting for bump PR #${ prNumber } to be merged, will give up at ${ new Date(timeoutTime).toLocaleString() }`);
 

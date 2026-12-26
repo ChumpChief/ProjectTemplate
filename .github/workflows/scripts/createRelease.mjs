@@ -1,4 +1,4 @@
-module.exports = async ({github, context, core, exec}, { releaseNotes }, { tagName }) => {
+export default async ({github, context, core, exec}, { releaseNotes }, { tagName }) => {
     console.log("Getting latest release...");
     let isLatest = true;
     try {

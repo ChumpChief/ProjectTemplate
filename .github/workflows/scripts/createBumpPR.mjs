@@ -1,4 +1,4 @@
-module.exports = async ({github, context, core, exec}, { baseBranchName, bumpBranchName, releaseNotes }, dryRun) => {
+export default async ({github, context, core, exec}, { baseBranchName, bumpBranchName, releaseNotes }, dryRun) => {
     // Check if the bump PR already exists
     const { data: existingPullRequests } = await github.rest.pulls.list({
         owner: context.repo.owner,
