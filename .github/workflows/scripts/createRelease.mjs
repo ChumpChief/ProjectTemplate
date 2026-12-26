@@ -20,8 +20,8 @@ export default async ({ github, context }, { releaseNotes }, { tagName }) => {
             patch: newReleaseVersionParsed[3],
         };
         isLatest = (newReleaseVersionInfo.major > latestReleaseVersionInfo.major)
-          || (newReleaseVersionInfo.major === latestReleaseVersionInfo.major && newReleaseVersionInfo.minor > latestReleaseVersionInfo.minor)
-          || (newReleaseVersionInfo.major === latestReleaseVersionInfo.major && newReleaseVersionInfo.minor === latestReleaseVersionInfo.minor && newReleaseVersionInfo.patch > latestReleaseVersionInfo.patch);
+            || (newReleaseVersionInfo.major === latestReleaseVersionInfo.major && newReleaseVersionInfo.minor > latestReleaseVersionInfo.minor)
+            || (newReleaseVersionInfo.major === latestReleaseVersionInfo.major && newReleaseVersionInfo.minor === latestReleaseVersionInfo.minor && newReleaseVersionInfo.patch > latestReleaseVersionInfo.patch);
     } catch (error) {
         // Unfortunately, getLatestRelease gives a 404 error when no releases exist, so we'll just suppress that.
         // TODO: See if there's a way to distinguish normal 404 errors from the no releases case.
