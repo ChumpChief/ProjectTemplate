@@ -3,7 +3,7 @@
 import yml from "eslint-plugin-yml";
 
 export const ymlConfigs = [
-    ...yml.configs["flat/recommended"],
+    ...yml.configs["flat/standard"],
     {
         files: ["**/*.yml", "**/*.yaml"],
         rules: {
@@ -31,7 +31,7 @@ export const ymlConfigs = [
             // "yml/no-tab-indent": "error", // Enabled in recommended
             // "yml/no-trailing-spaces": "error", // Enabled in standard
             // "yml/no-trailing-zeros": "error", // Enabled in standard
-            // "yml/plain-scalar": "error", // Enabled in standard
+            "yml/plain-scalar": "off", // Enabled in standard
             // "yml/quotes": "error", // Enabled in standard
             // "yml/require-string-key": "error",
             // "yml/sort-keys": "error",
